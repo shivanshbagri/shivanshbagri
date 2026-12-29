@@ -4,7 +4,9 @@
 
 **Co-founder of [Khetvaani Technologies](https://www.khetvaani.in/founders/shivansh-bagri/) · M.Tech in VLSI Design at NIT Hamirpur · GATE 2026 qualified**
 
-I design digital circuits and build software for farmers. At Khetvaani, I lead product and engineering, from soil sampling plans to an offline assistant that understands Bhojpuri.
+I design digital circuits and build software for farmers. At Khetvaani, I lead technology and product development across the field rover, sensors, multilingual AI and farmer app.
+
+**Explore my work** · [Try OURROS AI](https://www.khetvaani.in/ourros-ai/) · [Compare field readings](https://github.com/shivanshbagri/khetvaani#try-a-field-comparison) · [Run my RTL simulations](https://github.com/shivanshbagri/vlsi-design-lab#run-the-simulations)
 
 [LinkedIn](https://www.linkedin.com/in/shivansh-bagri-788172256/) · [Contact](mailto:ceo@khetvaani.in) · [VLSI Design Lab](https://github.com/shivanshbagri/vlsi-design-lab) · [Academic projects](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md)
 
@@ -12,9 +14,15 @@ I design digital circuits and build software for farmers. At Khetvaani, I lead p
 
 **[khetvaani.in](https://www.khetvaani.in/)** · **[90-second presentation](https://www.khetvaani.in/#journey)** · **[हिंदी में देखें](https://www.khetvaani.in/hi/#journey)** · [Ideation and tech stack](https://github.com/shivanshbagri/khetvaani/blob/main/docs/ideation.md)
 
+### OURROS AI · Online test
+
+[Open in browser](https://ourras-ai.sani-bagri-1052.chatgpt.site/chat) · [Android APK and installation](https://www.khetvaani.in/ourros-ai/) · [हिंदी गाइड](https://github.com/shivanshbagri/khetvaani/blob/main/docs/ourros-hi.md)
+
+Ask a farming question by voice or text and add a crop photo if helpful. The test app needs internet and location access. It sends your question, recent chat context, location and selected photo to an online service. Please leave out personal details.
+
 ### Why we started
 
-In conversations with local farmers, one problem kept coming up. Walking every row takes time, and soil near the path can look quite different from soil at the far end of the same field. Soham Kanaujia and I started Khetvaani to help growers decide **where to check first**.
+In conversations with local farmers, one problem kept coming up. Walking every row takes time, and soil near the path can look quite different from soil at the far end of the same field. [Soham Kanaujia](https://www.khetvaani.in/founders/soham-kanaujia/) and I started Khetvaani to help growers decide **where to check first**.
 
 1. **Soil testing.** Compare several locations and flag differences for a closer look. Nutrient levels and impurities each need their own tests. In our [field note demo](https://github.com/shivanshbagri/khetvaani#try-a-field-comparison), two sample readings differ by 25 points. A farmer can record what they find in their own words.
 2. **Farm robotics.** Our [Field Rover concept](https://www.khetvaani.in/#rover) shows how a farmer could approve a route on a phone, inspect the soil and plan seed placement. We’re exploring shared equipment to keep costs down.
@@ -51,7 +59,7 @@ All four examples reach the crop symptoms topic in the offline prototype. I chec
 
 I’ve worked on Verilog RTL, FPGA implementation, static timing analysis, CMOS layout and firmware for 8051, PIC and ARM microcontrollers. I’m open to entry-level VLSI and embedded systems roles.
 
-**GitHub** · [3 public repositories](https://github.com/shivanshbagri?tab=repositories) · [2 tested RTL designs](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/verification.md) · [6 academic projects](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md) · [Contribution history](https://github.com/shivanshbagri?tab=overview#js-contribution-activity)
+**GitHub** · [Public repositories](https://github.com/shivanshbagri?tab=repositories) · [2 tested RTL designs](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/verification.md) · [6 academic projects](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md) · [Contribution history](https://github.com/shivanshbagri?tab=overview#js-contribution-activity)
 
 ## Selected projects
 
