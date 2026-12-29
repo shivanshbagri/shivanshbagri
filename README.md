@@ -6,9 +6,14 @@
 
 I design digital circuits and build software for farmers. At Khetvaani, I lead technology and product development across the field rover, sensors, multilingual AI and farmer app.
 
-**Explore my work** · [Try OURROS AI](https://www.khetvaani.in/ourros-ai/) · [Compare field readings](https://github.com/shivanshbagri/khetvaani#try-a-field-comparison) · [Run my RTL simulations](https://github.com/shivanshbagri/vlsi-design-lab#run-the-simulations)
-
 [LinkedIn](https://www.linkedin.com/in/shivansh-bagri-788172256/) · [Contact](mailto:ceo@khetvaani.in) · [VLSI Design Lab](https://github.com/shivanshbagri/vlsi-design-lab) · [Academic projects](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md)
+
+## Featured engineering work
+
+| Project | Try it | Live checks |
+| --- | --- | --- |
+| [Khetvaani](https://github.com/shivanshbagri/khetvaani) · JavaScript | [Compare two plots in four languages](https://github.com/shivanshbagri/khetvaani#try-a-field-comparison) · [Read the tests](https://github.com/shivanshbagri/khetvaani/blob/main/tests/field-note.test.mjs) | [![Field note tests](https://github.com/shivanshbagri/khetvaani/actions/workflows/field-note.yml/badge.svg)](https://github.com/shivanshbagri/khetvaani/actions/workflows/field-note.yml) |
+| [VLSI Design Lab](https://github.com/shivanshbagri/vlsi-design-lab) · SystemVerilog | [Run the simulations](https://github.com/shivanshbagri/vlsi-design-lab#run-the-simulations) · [Inspect a FIFO stall](https://github.com/shivanshbagri/vlsi-design-lab#what-happens-when-the-reader-stops) | [![RTL verification](https://github.com/shivanshbagri/vlsi-design-lab/actions/workflows/rtl.yml/badge.svg)](https://github.com/shivanshbagri/vlsi-design-lab/actions/workflows/rtl.yml) |
 
 ## Khetvaani Technologies
 
@@ -20,13 +25,17 @@ I design digital circuits and build software for farmers. At Khetvaani, I lead t
 
 Ask a farming question by voice or text and add a crop photo if helpful. The test app needs internet and location access. It sends your question, recent chat context, location and selected photo to an online service. Please leave out personal details.
 
-### Why we started
+<details>
+<summary><strong>Why we started and how the field rover would work</strong></summary>
+
 
 In conversations with local farmers, one problem kept coming up. Walking every row takes time, and soil near the path can look quite different from soil at the far end of the same field. [Soham Kanaujia](https://www.khetvaani.in/founders/soham-kanaujia/) and I started Khetvaani to help growers decide **where to check first**.
 
 1. **Soil testing.** Compare several locations and flag differences for a closer look. Nutrient levels and impurities each need their own tests. In our [field note demo](https://github.com/shivanshbagri/khetvaani#try-a-field-comparison), two sample readings differ by 25 points. A farmer can record what they find in their own words.
 2. **Farm robotics.** Our [Field Rover concept](https://www.khetvaani.in/#rover) shows how a farmer could approve a route on a phone, inspect the soil and plan seed placement. We’re exploring shared equipment to keep costs down.
 3. **Selling a harvest.** The [marketplace example](https://www.khetvaani.in/#market) shows how two growers with 300 kg and 200 kg of tomatoes could fill one 500 kg order together.
+
+</details>
 
 ### OURRAS AI · An offline prototype
 
@@ -59,10 +68,6 @@ All four examples reach the crop symptoms topic in the offline prototype. I chec
 
 I’ve worked on Verilog RTL, FPGA implementation, static timing analysis, CMOS layout and firmware for 8051, PIC and ARM microcontrollers. I’m open to entry-level VLSI and embedded systems roles.
 
-**GitHub** · [Public repositories](https://github.com/shivanshbagri?tab=repositories) · [2 tested RTL designs](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/verification.md) · [6 academic projects](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md) · [Contribution history](https://github.com/shivanshbagri?tab=overview#js-contribution-activity)
-
-## Selected projects
-
 ### [VLSI Design Lab](https://github.com/shivanshbagri/vlsi-design-lab)
 
 Two AI-assisted SystemVerilog lab exercises explore how to average a stream of sensor readings. Run `make test` to reproduce the checks.
@@ -80,3 +85,5 @@ Two AI-assisted SystemVerilog lab exercises explore how to average a stream of s
 | --- | --- |
 | CMOS and device simulation | [Inverter, NAND and NOR layouts](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#cmos-gate-design-and-layout) · [FinFET](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#finfet-simulation) · [Gate-all-around FET](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#gate-all-around-fet-simulation) |
 | Electronics and embedded systems | [Piezoelectric energy harvesting](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#piezoelectric-energy-harvesting) · [Voice-controlled robot](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#voice-controlled-robot) · [Smart mirror](https://github.com/shivanshbagri/vlsi-design-lab/blob/main/docs/projects.md#smart-mirror) |
+
+[All repositories](https://github.com/shivanshbagri?tab=repositories) · [Contribution history](https://github.com/shivanshbagri?tab=overview#js-contribution-activity) · [Khetvaani founders](https://www.khetvaani.in/founders/)
