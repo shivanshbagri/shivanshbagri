@@ -19,12 +19,6 @@ I design digital circuits and build software for farmers. At Khetvaani, I lead t
 
 **[khetvaani.in](https://www.khetvaani.in/)** · **[90-second presentation](https://www.khetvaani.in/#journey)** · **[हिंदी में देखें](https://www.khetvaani.in/hi/#journey)** · [Ideation and tech stack](https://github.com/shivanshbagri/khetvaani/blob/main/docs/ideation.md)
 
-### Field Rover · Concept animations
-
-[Soil sampling and seed placement](https://github.com/shivanshbagri/khetvaani/tree/main/demo/rover) · [Bilingual field walkthrough](https://github.com/shivanshbagri/khetvaani/blob/main/docs/tomato.md)
-
-The two clips show how the probe and seed gripper would move. The offline demo includes English and Hindi descriptions, with playback controls for each step.
-
 ### OURROS AI · Online test
 
 [Open in browser](https://ourras-ai.sani-bagri-1052.chatgpt.site/chat) · [Android APK and installation](https://www.khetvaani.in/ourros-ai/) · [हिंदी गाइड](https://github.com/shivanshbagri/khetvaani/blob/main/docs/ourros-hi.md)
